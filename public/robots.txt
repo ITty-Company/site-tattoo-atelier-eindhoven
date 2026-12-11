@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tattoo-atelier-eindhoven.krasnovaanastasiia.workers.dev/sitemap.xml

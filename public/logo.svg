@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-label="Tattoo Atelier Eindhoven">
+  <title>Tattoo Atelier Eindhoven</title>
+  <!-- stencil-lijn: fijne violette tak, overgetrokken in inkt -->
+  <path d="M18 92 C70 84 120 96 170 88 S 260 80 300 90" fill="none" stroke="#4A2F8F" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M96 89 q6 -14 20 -16 q-4 12 -20 16z M150 91 q10 -12 24 -10 q-8 10 -24 10z M228 84 q8 -13 22 -12 q-6 11 -22 12z" fill="none" stroke="#4A2F8F" stroke-width="1.2"/>
+  <text x="16" y="62" font-family="Gloock, Georgia, serif" font-size="46" fill="#141216" letter-spacing="-0.5">Tattoo Atelier</text>
+  <text x="316" y="95" font-family="Fragment Mono, ui-monospace, monospace" font-size="11" fill="#141216" letter-spacing="2.2">EINDHOVEN</text>
+  <circle cx="306" cy="91" r="2.4" fill="#141216"/>
+</svg>
